@@ -2,7 +2,7 @@ varexpress= require('express');
 varrouter= express.Router();
 // 接続情報を設定
 const{ MongoClient} = require("mongodb");
-consturi= "mongodb+srv://koh:kohtaroh01xxx@cluster0.y5uxhta.mongodb.net/food?retryWrites=true&w=majority ";
+consturi= "mongodb+srv://shadow252513_db_user:zXCeyZw12IhA6OZ2@cluster0.oygylu1.mongodb.net";
 constclient= newMongoClient(uri);
 router.get('/', async(req, res) =>{
 // データベース、コレクションを指定
