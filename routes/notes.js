@@ -5,7 +5,7 @@ const router = express.Router();
 // 接続情報を設定
 const{ MongoClient} = require("mongodb");
 consturi= "mongodb+srv://shadow252513_db_user:zXCeyZw12IhA6OZ2@cluster0.oygylu1.mongodb.net";
-constclient= newMongoClient(uri);
+constclient= new MongoClient(uri);
 router.get('/', async(req, res) =>{
 // データベース、コレクションを指定
 constdatabase= client.db('notes');
