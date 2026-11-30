@@ -1,5 +1,7 @@
-varexpress= require('express');
-varrouter= express.Router();
+const express = require('express');
+const router = express.Router();
+
+
 // 接続情報を設定
 const{ MongoClient} = require("mongodb");
 consturi= "mongodb+srv://shadow252513_db_user:zXCeyZw12IhA6OZ2@cluster0.oygylu1.mongodb.net";
